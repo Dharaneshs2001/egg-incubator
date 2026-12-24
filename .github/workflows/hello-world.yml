@@ -1,0 +1,12 @@
+name: Hello World on my runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: [self-hosted, Windows, X64, dell]
+    steps:
+      - name: Say hello
+        run: Write-Output "Hello, world!"
+        shell: pwsh
